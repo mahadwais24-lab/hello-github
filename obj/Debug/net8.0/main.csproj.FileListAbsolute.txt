@@ -1,0 +1,42 @@
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\bin\Debug\net8.0\main.exe
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\bin\Debug\net8.0\main.deps.json
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\bin\Debug\net8.0\main.runtimeconfig.json
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\bin\Debug\net8.0\main.dll
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\bin\Debug\net8.0\main.pdb
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\obj\Debug\net8.0\main.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\obj\Debug\net8.0\main.AssemblyInfoInputs.cache
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\obj\Debug\net8.0\main.AssemblyInfo.cs
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\obj\Debug\net8.0\main.csproj.CoreCompileInputs.cache
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\obj\Debug\net8.0\main.dll
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\obj\Debug\net8.0\refint\main.dll
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\obj\Debug\net8.0\main.pdb
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\obj\Debug\net8.0\main.genruntimeconfig.cache
+C:\Users\hamda\OneDrive\Documents\programmation objet oriente\main\main\obj\Debug\net8.0\ref\main.dll
+C:\Users\hamda\OneDrive\Desktop\main\bin\Debug\net8.0\main.exe
+C:\Users\hamda\OneDrive\Desktop\main\bin\Debug\net8.0\main.deps.json
+C:\Users\hamda\OneDrive\Desktop\main\bin\Debug\net8.0\main.runtimeconfig.json
+C:\Users\hamda\OneDrive\Desktop\main\bin\Debug\net8.0\main.dll
+C:\Users\hamda\OneDrive\Desktop\main\bin\Debug\net8.0\main.pdb
+C:\Users\hamda\OneDrive\Desktop\main\obj\Debug\net8.0\main.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamda\OneDrive\Desktop\main\obj\Debug\net8.0\main.AssemblyInfoInputs.cache
+C:\Users\hamda\OneDrive\Desktop\main\obj\Debug\net8.0\main.AssemblyInfo.cs
+C:\Users\hamda\OneDrive\Desktop\main\obj\Debug\net8.0\main.csproj.CoreCompileInputs.cache
+C:\Users\hamda\OneDrive\Desktop\main\obj\Debug\net8.0\main.dll
+C:\Users\hamda\OneDrive\Desktop\main\obj\Debug\net8.0\refint\main.dll
+C:\Users\hamda\OneDrive\Desktop\main\obj\Debug\net8.0\main.pdb
+C:\Users\hamda\OneDrive\Desktop\main\obj\Debug\net8.0\main.genruntimeconfig.cache
+C:\Users\hamda\OneDrive\Desktop\main\obj\Debug\net8.0\ref\main.dll
+C:\Users\hamda\OneDrive\Desktop\projet1\bin\Debug\net8.0\main.exe
+C:\Users\hamda\OneDrive\Desktop\projet1\bin\Debug\net8.0\main.deps.json
+C:\Users\hamda\OneDrive\Desktop\projet1\bin\Debug\net8.0\main.runtimeconfig.json
+C:\Users\hamda\OneDrive\Desktop\projet1\bin\Debug\net8.0\main.dll
+C:\Users\hamda\OneDrive\Desktop\projet1\bin\Debug\net8.0\main.pdb
+C:\Users\hamda\OneDrive\Desktop\projet1\obj\Debug\net8.0\main.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamda\OneDrive\Desktop\projet1\obj\Debug\net8.0\main.AssemblyInfoInputs.cache
+C:\Users\hamda\OneDrive\Desktop\projet1\obj\Debug\net8.0\main.AssemblyInfo.cs
+C:\Users\hamda\OneDrive\Desktop\projet1\obj\Debug\net8.0\main.csproj.CoreCompileInputs.cache
+C:\Users\hamda\OneDrive\Desktop\projet1\obj\Debug\net8.0\main.dll
+C:\Users\hamda\OneDrive\Desktop\projet1\obj\Debug\net8.0\refint\main.dll
+C:\Users\hamda\OneDrive\Desktop\projet1\obj\Debug\net8.0\main.pdb
+C:\Users\hamda\OneDrive\Desktop\projet1\obj\Debug\net8.0\main.genruntimeconfig.cache
+C:\Users\hamda\OneDrive\Desktop\projet1\obj\Debug\net8.0\ref\main.dll
